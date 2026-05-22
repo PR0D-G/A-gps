@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "997079076375",
+    "project_id": "agps-84605",
+    "storage_bucket": "agps-84605.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:997079076375:android:f0c9ece46927af69099652",
+        "android_client_info": {
+          "package_name": "com.antigravity.agps"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3J7ilbsNPLES8xENDbPrFgpY9MK9U9rs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
