@@ -1,6 +1,6 @@
 {
-    "name": "agps",
-    "short_name": "agps",
+    "name": "A-gps",
+    "short_name": "A-gps",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
